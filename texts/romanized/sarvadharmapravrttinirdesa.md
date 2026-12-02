@@ -56,15 +56,15 @@ changes: "Transcribed from page images of the printed edition and proofread agai
 
 ### 2) SC 2378/1/4
 
-deśehi nāyaka anaṃtayaśāḥ ◊ śāntaḥ praśā ○ nta upaśāṃta satā ayam īdṛśa parṣa agravarā 1 dṛṣṭīgatāna katha bodhi bhave mānaṃ ca krodha tathā īrṣyam api | rāgasvabhāva katha bodhi bhave deśehi nāyaka anaṃtayaśāḥ 2 nirvāṇa yatra na bhave anigha saṃskāradhātu ka ○ tha bodhi bhave | ya[thā] dharma advaya bhaveyu jina pravyāharāhi gira kāruṇika 3 atyaṃtamukta katha dharma bhave nirvāṇasādṛśa vimuktisamā | ākāśasādṛśa bhaveya kathaṃ saṃ ge asakta na ca baddha kvaci 4 karad eka brahma ○ rutadevarutā vimalaprabhā kanakavarṇanibhā | śuddhaprabhasvara anaṃtaguṇā deśehi dharmata atyaṃta mune 5 kathaṃ bodhi samābhava nīvaraṇā bodhisvabhāva katha kāma bhave | dharmā adharma katham ekanayā khagasādṛśā vi ○ malā ś[u]ddha + .. | 6 yatrā na saṃ[khya na a]saṃkhya bhave parinirvṛtā dharma bhaveya katham\* | bodhiṃ pi yatra na bhave anighā sarvajñatā pi na bhaveya katham\* 7 kkriya akkriyā
+deśehi nāyaka anaṃtayaśāḥ ◊ śāntaḥ praśā ○ nta upaśāṃta satā ayam īdṛśa parṣa agravarā 1 dṛṣṭīgatāna katha bodhi bhave mānaṃ ca krodha tathā īrṣyam api | rāgasvabhāva katha bodhi bhave deśehi nāyaka anaṃtayaśāḥ 2 nirvāṇa yatra na bhave anigha saṃskāradhātu ka ○ tha bodhi bhave | ya[thā] dharma advaya bhaveyu jina pravyāharāhi gira kāruṇika 3 atyaṃtamukta katha dharma bhave nirvāṇasādṛśa vimuktisamā | ākāśasādṛśa bhaveya kathaṃ saṃge asakta na ca baddha kvaci 4 karad eka brahma ○ rutadevarutā vimalaprabhā kanakavarṇanibhā | śuddhaprabhasvara anaṃtaguṇā deśehi dharmata atyaṃta mune 5 kathaṃ bodhi samābhava nīvaraṇā bodhisvabhāva katha kāma bhave | dharmā adharma katham ekanayā khagasādṛśā vi ○ malā ś[u]ddha + .. | 6 yatrā na saṃ[khya na a]saṃkhya bhave parinirvṛtā dharma bhaveya katham\* | bodhiṃ pi yatra na bhave anighā sarvajñatā pi na bhaveya katham\* 7 kkriya akkriyā
 
-akaraṇā ca bhave graha agrāha eta ubhau na bha ○ ve | [satva] .. t. + + kadāci bhave dharme hi āraṃbaṇa naiva bhave | 8 yatrā na śīla na ca kṣāṃti bhave dauśīliyā pi na bhaveya kvacit\* dhyānaś ca prajña na bhaveya kathaṃ ajñāna jñāna [na] la[bhe]ya kva cit\* 9 vimalā viśuddha katha dharmā bhave niṣkiṃcanā ○ khagasamā ca bhave | cittaṃ kadāci na ca śleṣa kvacin niścetanā ca kathaṃ dharma bhave 10 yatra parijña na bhaveya kvacin na ca bhāvanā na pi ca sākṣikṛyā | prahāṇa yatra na bhaveya kvaci ākāśadhātu katha satva bhavet\* 11 ekāna ○ yā yatra dharma bhave yatrā pravṛtti na ca jātu bhave | utpāda jātu na bhaveya kvaci etadṛśā dharmata deśayehi 12 yatrā na śaikṣa na bhave arhaṃ pratyekabuddha na bhaveya kvaci | bodhigaveṣa na labheya kvaci na ca āgatā na ○ gata dharma bhave | 13 yatra na vāsa na ca sthāna bhave naivāgatā na pi ca āgamanam\* na ca āgatā na gata dharma kvaci sthānasthitā acalam ekasamā 14 yatrā na saṃjña na ca
+akaraṇā ca bhave graha agrāha eta ubhau na bha ○ ve | [satva] .. t. + + kadāci bhave dharme hi āraṃbaṇa naiva bhave | 8 yatrā na śīla na ca kṣāṃti bhave dauśīliyā pi na bhaveya kvacit\* dhyānaś ca prajña na bhaveya kathaṃ ajñāna jñāna [na] la[bhe]ya kvacit\* 9 vimalā viśuddha katha dharmā bhave niṣkiṃcanā ○ khagasamā ca bhave | cittaṃ kadāci na ca śleṣa kvacin niścetanā ca kathaṃ dharma bhave 10 yatra parijña na bhaveya kvacin na ca bhāvanā na pi ca sākṣikṛyā | prahāṇa yatra na bhaveya kvaci ākāśadhātu katha satva bhavet\* 11 ekāna ○ yā yatra dharma bhave yatrā pravṛtti na ca jātu bhave | utpāda jātu na bhaveya kvaci etadṛśā dharmata deśayehi 12 yatrā na śaikṣa na bhave arhaṃ pratyekabuddha na bhaveya kvaci | bodhigaveṣa na labheya kvaci na ca āgatā na ○ gata dharma bhave | 13 yatra na vāsa na ca sthāna bhave naivāgatā na pi ca āgamanam\* na ca āgatā na gata dharma kvaci sthānasthitā acalam ekasamā 14 yatrā na saṃjña na ca
 
 ### 3) SC 2378/1/10, 1/17c, 1/26
 
-rūpa bhave rūpasvabhāva katha bodhi bhave | ○ rūpaṃ ca bodhi bhave advayatā + + + śā dharmata brūhi jina 15 yatrā na buddha na ca dharma bhave saṃghā ca yatra na bhaveya kvaci | buddhāś ca dharma tatha saṃ[gha]varā ete bhaveya katha m ekanayāḥ 16 yatrā na śuṇya ani ○ mitta bhave [na] śleṣa naiva aśleṣa bhavet\* nāmā anāma katha dharma bhave girighoṣa va lpa tha pratiśrusamā 17 utpāda yatra na bhaveya nighā anutpāda tatra na bhaveya kvaci | na ca nirvṛtā na ca saṃsaraṇā katha sarvadha ○ rma bhava ekanayāḥ 18 ya[trā] na deva na ca nāga bhave na ca kiṃnarā na pi ca yakṣa bhave | narakāpi tatra na bhaveya kvaci naivāgatīyu na pi satva bhave 19 yad bhāṣa se nāyaka dharmavarā yo bhāṣaṃti tīrthika ○ pāpamatī | .. + [u]bhau katha [bha]ve kanayā sarvakṣarā ekapraveśa bhave 20 || ❁ atha khalu bhagavāṃ siṃhavikkrāṃtagāmisya bodhisatvasya mahāsatvasya sādhukāram adāt\* |
+rūpa bhave rūpasvabhāva katha bodhi bhave | ○ rūpaṃ ca bodhi bhave advayatā + + + śā dharmata brūhi jina 15 yatrā na buddha na ca dharma bhave saṃghā ca yatra na bhaveya kvaci | buddhāś ca dharma tatha saṃ[gha]varā ete bhaveya katham ekanayāḥ 16 yatrā na śuṇya ani ○ mitta bhave [na] śleṣa naiva aśleṣa bhavet\* nāmā anāma katha dharma bhave girighoṣa va lpa tha pratiśrusamā 17 utpāda yatra na bhaveya nighā anutpāda tatra na bhaveya kvaci | na ca nirvṛtā na ca saṃsaraṇā katha sarvadha ○ rma bhava ekanayāḥ 18 ya[trā] na deva na ca nāga bhave na ca kiṃnarā na pi ca yakṣa bhave | narakāpi tatra na bhaveya kvaci naivāgatīyu na pi satva bhave 19 yad bhāṣase nāyaka dharmavarā yo bhāṣaṃti tīrthika ○ pāpamatī | .. + [u]bhau katha [bha]ve kanayā sarvakṣarā ekapraveśa bhave 20 || ❁ atha khalu bhagavāṃ siṃhavikkrāṃtagāmisya bodhisatvasya mahāsatvasya sādhukāram adāt\* |
 
-sādhu sādhu kulaputra āścaryaṃ yāva sarvaloka ○ vipratyaya[n.] + [e]ṣā praśna[par.]pṛcchā | saṃmohamātra. kulaputra sadevako loka [ā]padyeta alaṃ kulaputra kiṃ tavānena praśnaparipṛcchayā | a[bhū]mir atra ādikarmi kānāṃ bodhisatvānāṃ śuṇyatadṛṣṭīnāṃ āni ○ mittadṛṣṭīnāṃ apraṇihitadṛṣṭī[nā]ṃ anutpādadṛṣṭīnāṃ | abhāvadṛṣṭīnāṃ | alakṣaṇadṛṣṭīnāṃ | nirvāṇadṛṣṭīnāṃ | buddhadṛṣṭīnāṃ | bodhidṛṣṭīnāṃ | naitaṃ kulaputra dharmadeśanā ādi karmikāṇāṃ bodhisatvānāṃ vaktavyā | tat ka ○ smād dhetoḥ sarveṇa sarva kuśalamūlā na samudāgacchaṃti utpathe ca bhaveya buddhabodhiḥ ucchedaṃ vā śāśvataṃ vā pateyuḥ na ca jāneya kiṃ sandhāya tathāgatena dharmo deśita iti | evaṃm ukte siṃhavi ○ kkrāṃtagāmī bodhisatvo mahā[s]. .. [ḥ] bhagavaṃtam etad avocat\* deśetu bhagavāṃ ye te bhaviṣyaṃti anāgate dhvani bodhisatvā śuṇyatādṛṣṭyā ānimittadṛṣṭyā apraṇi
+sādhu sādhu kulaputra āścaryaṃ yāva sarvaloka ○ vipratyaya[n.] + [e]ṣā praśna[par.]pṛcchā | saṃmohamātra. kulaputra sadevako loka [ā]padyeta alaṃ kulaputra kiṃ tavānena praśnaparipṛcchayā | a[bhū]mir atra ādikarmikānāṃ bodhisatvānāṃ śuṇyatadṛṣṭīnāṃ āni ○ mittadṛṣṭīnāṃ apraṇihitadṛṣṭī[nā]ṃ anutpādadṛṣṭīnāṃ | abhāvadṛṣṭīnāṃ | alakṣaṇadṛṣṭīnāṃ | nirvāṇadṛṣṭīnāṃ | buddhadṛṣṭīnāṃ | bodhidṛṣṭīnāṃ | naitaṃ kulaputra dharmadeśanā ādikarmikāṇāṃ bodhisatvānāṃ vaktavyā | tat ka ○ smād dhetoḥ sarveṇa sarva kuśalamūlā na samudāgacchaṃti utpathe ca bhaveya buddhabodhiḥ ucchedaṃ vā śāśvataṃ vā pateyuḥ na ca jāneya kiṃ sandhāya tathāgatena dharmo deśita iti | evaṃm ukte siṃhavi ○ kkrāṃtagāmī bodhisatvo mahā[s]. .. [ḥ] bhagavaṃtam etad avocat\* deśetu bhagavāṃ ye te bhaviṣyaṃti anāgate dhvani bodhisatvā śuṇyatādṛṣṭyā ānimittadṛṣṭyā apraṇi
 
 ### 4) SC 2378/1/45
 
@@ -256,7 +256,7 @@ ya ... *10 akṣaras and 1 pāda* ... || 16 ||
 (iriyāpatha)skhalite ca sakta ... *5 akṣaras and 1 pāda* ... |  
 ... *2 pādas* ... || 18 ||
 
-#### 7) Śikṣ
+#### 7) Śikṣāsamuccaya
 
 ddho caratīha cārikam || (31 ||)
 
@@ -316,7 +316,7 @@ khalu viśuddhacāritro dharmabhā(ṇaka ... ... bo)dhisatvānāṃ aprasādaci
 
 ... ka sarvakarmāvaraṇaṃ ... ... kulaputra ... ... (sama)nvāgato bhavet | yaś ce. ...
 
-### §7: Śikṣ.
+### §7: Śikṣāsamuccaya
 
 ye kulaputraivaṃrūpeṇa karmāvaraṇenānarthikāḥ | tair na dvitīyasya bodhisatvasya sarvvacaryāsu vipratipattavyaṃ | sarvvāḥ kriyās tasyādhimoktavyāḥ | evañ cittam utpādayitavyaṃ na ahaṃ paracittaṃ jāne durvvijñeyā satvacaryā | idañ ca khalu kulaputrārthavaśaṃ saṃpaśyaṃs tathāgata evandharman deśayati na pudgalena pudgalaḥ pramātavyaḥ | aham vā pudgalaṃ pramiṇuyāṃ yo vā syān mādṛśaḥ | yaḥ kulaputrātmānaṃ rakṣitukāmas tena na kasyacic caryā vivecayitavyā | na pareṣāṃ vikuṭṭanā karttavyā | ayam īdṛśo ’yam īdṛśa iti | buddhadharmābhiyuktena bhavitavyaṃ rātrindivaṃ dharmapaliguddhamānaseneti ||
 
@@ -384,13 +384,13 @@ niraṃgaṇā maṃjuśri sarvadharmāḥ idaṃ kīlapadaṃ | āha kenedaṃ 
 
 ### §11
 
-#### Śikṣ.
+#### Śikṣāsamuccaya
 
 bodhisatva āpattyā codayati dūrībhavati bodhiḥ | karmāvaraṇañ ca parigṛhṇāti | īrṣayā codayati dūrībhavati bodhiḥ | īryāpathena codayati dūrībhavati bodhiḥ | saced bodhisatvasyāntike hīnasaṃjñām utpādayati ātmani codārasaṃjñāṃ kṣiṇoty ātmānaṃ karmāvaraṇañ ca gṛhṇāti | iha bodhisatvena bodhisatvam avavadatā ’nuśāsatā vā śāstṛsaṃjñām upasthāpyāvavaditavyo ’nuśāsitavyaḥ | bodhisatvena bodhisatvasyāntike na paribhavacittam utpādayitavyaṃ | saced asyāparityaktā bodhiḥ | na devaputra bodhisatvaḥ kvacid eva kuśalamūlāni samucchinatti | yathā dvitīyabodhisatvam āśrityeti |
 
 ### §12
 
-#### Śikṣ.
+#### Śikṣāsamuccaya
 
 jayamateś ca bodhisatvasya pṛthivī vidāram adāt sa kālagato mahānirayaṃ prāpatad iti |
 

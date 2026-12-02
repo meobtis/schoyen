@@ -25,6 +25,9 @@ HEADING_REFERENCES = (
 PLACES = re.compile(r"^(?:D \d+[ab]\d|\((?:什|多|德)\) )")        # places of the Tibetan and Chinese parallels
 FIGURE = re.compile(r"\*\*\d+[a-z]?\*\*")                       # bold figures: manuscript lines and sides
 FOLIO_NOTE = "Reconstructed folio numbers appear in parentheses."
+# words divided at a manuscript line end: (end of the line, start of the next)
+JOINS = {("ādikarmi", "kānāṃ"), ("ādi", "karmikāṇāṃ"), ("saṃ", "ge"), ("kva", "cit" + STAR), ("katha", "m"),
+         ("bhāṣa", "se")}
 
 
 def survey(rows: list[str], log) -> str:
@@ -40,6 +43,7 @@ def survey(rows: list[str], log) -> str:
 
 
 def convert(path, front, body, log) -> str:
+    layout.GLUED = set(JOINS)
     body = body.strip("\n")
     for match in re.findall(r"<!--(.*?)-->", body, re.S):
         log.remove("page comments", match)
@@ -87,6 +91,8 @@ def convert(path, front, body, log) -> str:
                 section = text
             for pattern in HEADING_REFERENCES:
                 text = layout.delete(text, pattern, log, "folio and parallel places in headings")
+            # the siglum that remains names the source of the passage: write it out
+            text = re.sub(r"Śikṣ\.?(?![^\W\d_])", "Śikṣāsamuccaya", text)
             blocks.append(layout.heading(level, text.rstrip(" :;,")))
             continue
         if not plain(line):
