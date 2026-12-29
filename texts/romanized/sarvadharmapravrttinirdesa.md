@@ -206,7 +206,7 @@ pratividdhā bhaviṣyati | śīlasya ca (varṇaṃ saṃprakāśayiṣyaṃti 
 
 ### §4: 5-7)
 
-(evam ukte bhagavān siṃhavikrāṃtagāminaṃ bodhisatvaṃ mahāsatvam etad avocat | sā)dhu ca suṣṭhu ca manasikuru bhaṣiṣye haṃ te etam arthaṃ \\<|\\> e(vaṃ bhagavann iti siṃhavikrāṃtagāmī bodhisatvo mahāsatvaḥ pratyaśrauṣīt | atha khalu bhagavāṃs tasyāṃ velāyām imā gāthā abhāṣata ||
+(evam ukte bhagavān siṃhavikrāṃtagāminaṃ bodhisatvaṃ mahāsatvam etad avocat | sā)dhu ca suṣṭhu ca manasikuru bhaṣiṣye haṃ te etam arthaṃ ⟨|⟩ e(vaṃ bhagavann iti siṃhavikrāṃtagāmī bodhisatvo mahāsatvaḥ pratyaśrauṣīt | atha khalu bhagavāṃs tasyāṃ velāyām imā gāthā abhāṣata ||
 
 ya) *8 akṣaras* bodhi sa na rāgadveṣam api kalpayatu |  
 rāgasvabhāva sada sa(rvadharmāḥ ... *one pāda* ... || 1 ||
@@ -333,13 +333,13 @@ D277a5-b5; Q 290b5-291a6; S 172b3-173a5; T 147b2-148a4
 
 (evam ukte mañ)juśrīḥ kumārabhūto bhaga(vantam etad avocat |) ...
 
-... (yena cittaṃ nāmamātraṃ jñāyate | idaṃ citte cittānupaśyanā smṛtyu)pasthānaṃ \\<|\\> yena na kuśalaḥ nākuśa(lo dharma upalabhyate | idaṃ dharme dharmānupaśyanā smṛtyupasthānam |) ...
+... (yena cittaṃ nāmamātraṃ jñāyate | idaṃ citte cittānupaśyanā smṛtyu)pasthānaṃ ⟨|⟩ yena na kuśalaḥ nākuśa(lo dharma upalabhyate | idaṃ dharme dharmānupaśyanā smṛtyupasthānam |) ...
 
 #### iii) pañcendriyāṇi
 
 MS r4, r3
 
-... yo sarvadharmān \<na> vicinoti ...  
+... yo sarvadharmān ⟨na⟩ vicinoti ...  
 ... (pra)jñendriyaṃ | evaṃ hi maṃjuśiri (pañcendriyāṇi draṣṭavyāni | )
 
 #### iv) sapta bodhyaṅgāni
