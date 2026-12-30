@@ -4,7 +4,7 @@ schoyen_id: sarvadharmapravrttinirdesa
 script: iast
 language: sa
 buddhist: true
-category: mahayana-sutra
+category: sutra/mahayana-sutra
 editor: Jens Braarvig
 source_edition: Braarvig, J. (2000). Sarvadharmāpravṛttinirdeśa. In J. Braarvig (Ed.), Buddhist manuscripts in the Schøyen Collection (Vol. 1, pp. 81–166). Hermes Publishing.
 source_url: http://hermesorder.no/docs/bmsc1.pdf
@@ -33,6 +33,7 @@ parallels:
     title: ཆོས་ཐམས་ཅད་སྐྱེ་བ་མེད་པར་བསྟན་པ།
     url: https://84000.co/translation/toh180
 intro_updated: 2026-12-30
+source_category: mahayana-sutra
 ---
 
 # Sarvadharmāpravṛttinirdeśa
