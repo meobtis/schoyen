@@ -4,7 +4,7 @@ schoyen_id: sarvadharmapravrttinirdesa
 script: iast
 language: sa
 buddhist: true
-category: sutra/mahayana-sutra
+category: sutra/bodhisattva
 editor: Jens Braarvig
 source_edition: Braarvig, J. (2000). Sarvadharmāpravṛttinirdeśa. In J. Braarvig (Ed.), Buddhist manuscripts in the Schøyen Collection (Vol. 1, pp. 81–166). Hermes Publishing.
 source_url: http://hermesorder.no/docs/bmsc1.pdf
